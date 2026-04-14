@@ -1,128 +1,105 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
+/* corpo */
 body {
-    background: linear-gradient(135deg, #4facfe, #00f2fe);
-    display: flex;
-    justify-content: center;
-    padding: 40px 10px;
+    font-family: Arial, sans-serif;
+    background-color: #e9ecef;
+    margin: 0;
+    padding: 20px;
 }
 
+/* caixa principal */
 .banner {
-    width: 100%;
-    max-width: 600px;
-    background: #fff;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    background-color: #ffffff;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
 }
 
-.banner h1 {
+/* título */
+h1 {
     text-align: center;
-    margin-bottom: 20px;
     color: #333;
 }
 
+/* labels */
 label {
-    font-weight: bold;
     margin-top: 10px;
     display: block;
+    color: #555;
 }
 
+/* inputs */
 input {
     width: 100%;
-    padding: 10px;
+    padding: 8px;
     margin-top: 5px;
-    border-radius: 6px;
     border: 1px solid #ccc;
-    transition: 0.3s;
+    border-radius: 5px;
 }
 
-input:focus {
-    border-color: #4facfe;
-    outline: none;
-}
-
+/* botão principal */
 button {
     width: 100%;
-    margin-top: 15px;
-    padding: 12px;
-    background: #4facfe;
-    border: none;
-    color: white;
-    font-weight: bold;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: #007bff;
-}
-
-#pedido {
-    margin-top: 25px;
-}
-
-#pedido h2 {
-    text-align: center;
-    margin-bottom: 10px;
-}
-
-#total-gastos {
-    list-style: none;
-    margin-top: 10px;
-}
-
-#total-gastos li {
-    background: #f5f5f5;
-    margin-bottom: 10px;
     padding: 10px;
-    border-radius: 6px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    transition: 0.2s;
-}
-
-#total-gastos li:hover {
-    background: #eaeaea;
-}
-
-.remover {
-    background: #dc3545;
-    border: none;
+    margin-top: 15px;
+    background-color: #007bff;
     color: white;
-    padding: 6px 10px;
+    border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 
-.remover:hover {
-    background: #a71d2a;
+/* hover botão */
+button:hover {
+    background-color: #0056b3;
 }
 
+/* seção de gastos */
+#pedido {
+    margin-top: 20px;
+}
+
+/* lista */
+#total-gastos {
+    list-style: none;
+    padding: 0;
+}
+
+/* item da lista */
+#total-gastos li {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* botão remover */
+.remover {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    margin-left: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* hover remover */
+.remover:hover {
+    background-color: #a71d2a;
+}
+
+/* total */
 #total {
     margin-top: 15px;
-    font-size: 18px;
     font-weight: bold;
     text-align: center;
 }
+
+/* destaque valores altos */
 .alto {
     color: red;
     font-weight: bold;
-}
-
-@media (max-width: 500px) {
-    .banner {
-        padding: 15px;
-    }
-
-    button {
-        font-size: 14px;
-    }
 }
