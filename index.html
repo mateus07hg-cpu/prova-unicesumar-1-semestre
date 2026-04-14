@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Suas Finanças Aqui</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+</head>
+
+<body>
+    <header class="banner">
+        <h1>Suas Finanças Aqui</h1>    
+                    <label>Gastos e Despesas</label>
+                    <input type="gastos" name="gastos" id="" 
+                placeholder="Com o que você gastou?">
+                    <label>Valores</label>
+                    <input type="valor" name="valor" id=""
+                placeholder="Digite o valor gasto:">
+                <label>Categoria</label>
+                    <input type="categoria" name="categoria" id=""
+                placeholder="Qual categoria se enquadra?">
+                    <button onclick="acessar()" type = "button">Adicionar</button> 
+                <section id="pedido">
+            <h2>Seus Gastos</h2>
+            <ul id="total-gastos">
+            </ul>
+            <p id="total">Total: R$ 0,00</p>
+            <button id="finalizar-pedido">Finalizar Despesas</button>
+        </section>    
+            </form>
+    </main>
+    <script src='script.js'></script>
